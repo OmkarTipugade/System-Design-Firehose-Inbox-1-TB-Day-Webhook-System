@@ -3,6 +3,7 @@
 **Rover System Design Challenge — Problem 2**  
 **Author:** Omkar Tipugade  
 **Selected approach:** S3-first ingestion
+**AI Chat link: https://chatgpt.com/share/6b2e5de6-2fc4-83ec-92eb-6b668226ea62
 
 ## Table of contents
 
